@@ -12,7 +12,7 @@ Aplicação Single Page Application (SPA) para resenhas críticas literárias au
 Construída sob a governança agêntica do **ECC (*Everything Claude Code*)**.
 
 # Site
-[https://resenha.willy.dev.br](https://resenha.willy.dev.br)
+[https://gerador-resenha.web.app](https://gerador-resenha.web.app)
 
 # Repositório
 
