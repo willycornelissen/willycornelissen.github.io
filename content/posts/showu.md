@@ -7,7 +7,7 @@ featureimage = "img/showu.png"
 
 # ShowU
 
-A Loom-style desktop screen recorder with a circular webcam face bubble that saves universal H.264 + AAC `.mp4` videos directly to your Desktop (`/home/willy/Desktop`).
+A Loom-style desktop screen recorder with a circular webcam face bubble that saves universal H.264 + AAC `.mp4` videos directly to your Desktop.
 
 ## Repositório
 
