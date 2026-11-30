@@ -1,7 +1,7 @@
 +++
 date = '2026-11-30T14:19:29-03:00'
 draft = false
-title = 'Showu'
+title = 'ShowU'
 featureimage = "img/showu.png"
 +++
 
