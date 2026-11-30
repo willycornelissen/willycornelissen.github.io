@@ -11,7 +11,7 @@ Aplicação Single-Page Application (SPA) inspirada no CMS **Ghost** e no tema e
 
 ## Site
 
-[https://castalia.willy.dev.br](https://castalia.willy.dev.br)
+[https://castalia.web.app](https://castalia.web.app)
 
 ## Repositório
 

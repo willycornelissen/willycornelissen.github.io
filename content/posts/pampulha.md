@@ -13,7 +13,7 @@ O projeto permite a consulta pública e imediata do **calendário de atividades*
 
 ## Site
 
-[https://pampulha.willy.dev.br](https://pampulha.willy.dev.br)
+[https://pampulha.web.app](https://pampulha.web.app)
 
 ## Repositório
 
