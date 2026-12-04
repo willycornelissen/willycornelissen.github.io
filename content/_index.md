@@ -2,6 +2,6 @@
 title: "Bem-vindo"
 ---
 
-Having fun with Spec Driven Development (SDD).
+Having fun with AI Assisted Development.
 
 
