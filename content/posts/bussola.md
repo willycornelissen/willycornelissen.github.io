@@ -2,12 +2,15 @@
 date = '2026-12-09T07:00:18-03:00'
 draft = false
 title = 'Bússola-Roleta Estóica'
-featureimage = "img/bussola.png"
+featureimage = "img/bussola.webp"
 +++
 
 # Bússola-Roleta Estóica
 
 Aplicação web estática interativa que simula uma bússola em SVG para sortear um dos quatro filósofos estóicos e exibir uma reflexão correspondente.
+
+# Site
+[https://bussola-estoica.web.app](https://bussola-estoica.web.app)
 
 ## Repositório
 
